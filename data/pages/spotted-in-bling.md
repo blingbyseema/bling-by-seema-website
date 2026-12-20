@@ -1,0 +1,6 @@
+---
+title: Spotted In Bling
+---
+<h2 style="text-align:center;">What Our Customers Say</h2><p style="text-align:center;">At Bling By Seema, every piece is chosen with care, and nothing makes us happier than seeing it become part of your special moments. Here are a few of our happy customers shining in their jewellery.</p><div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:24px 0;">
+<img src="/assets/img/content/IMG_0782_3c4cc343-4421-4d03-bdf9-e3154325b492.jpg" alt="Happy customer wearing Bling By Seema jewellery" style="max-width:320px;width:100%;height:auto;border-radius:8px;" loading="lazy"><img src="/assets/img/content/IMG_0783_6ecf07a2-c852-4675-bd99-3c07fae7d857.jpg" alt="Happy client wearing Bling By Seema earrings" style="max-width:320px;width:100%;height:auto;border-radius:8px;" loading="lazy"><img src="/assets/img/content/IMG_0784_49b4b907-c2e3-41fc-b806-45cc966f87df.jpg" alt="Customer wearing Bling By Seema necklace and earrings" style="max-width:320px;width:100%;height:auto;border-radius:8px;" loading="lazy">
+</div><p style="text-align:center;">Wearing Bling By Seema? We would love to see you shine. Tag <strong>@blingbyseema</strong> to be featured.</p>

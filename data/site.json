@@ -14,32 +14,81 @@
   "footer_tagline": "embrace subtlety",
   "blog": {
     "handle": "styling-guides",
-    "title": "Styling Guides",
-    "articles": [
-      {
-        "handle": "which-earrings-suit-your-face-shape",
-        "title": "Which Earrings Suit Your Face Shape?",
-        "published": "2026-12-08T19:06:00+04:00",
-        "author": "Bling By Seema",
-        "summary": "Long or round face? Find the earrings that balance your features, from jhumkas and chandbalis to long drops.",
-        "image": "assets/img/blog/13561FAE-59C9-4378-8B50-0977B5236068_600x600.jpg"
-      },
-      {
-        "handle": "curated-elegance-my-top-5-bridesmaid-necklace-set-picks-from-bling-by-seema",
-        "title": "Curated Elegance: My Top 5 Bridesmaid Necklace Sets",
-        "published": "2026-10-12T13:25:10+04:00",
-        "author": "Seema Daga",
-        "summary": "Seema's five favourite necklace sets for bridesmaids and close family: Kundan and Jadau pieces that look festive in photos without upstaging the bride.",
-        "image": "assets/img/blog/D3E9A9B9-6508-4F0C-8686-944DDAFF8FCF.jpg"
-      },
-      {
-        "handle": "what-the-vogue-wedding-atelier-taught-us-about-bridal-jewellery",
-        "title": "What the Vogue Wedding Atelier Taught Us About Bridal Jewellery",
-        "published": "2026-09-13T11:59:17+04:00",
-        "author": "Seema Daga",
-        "summary": "The first-ever Vogue Wedding Atelier brought India's top bridal couturiers and jewellers together at the Taj Palace, Delhi — and the big theme was heritage craftsmanship made modern. Our latest blog post breaks…",
-        "image": "assets/img/blog/D3E9A9B9-6508-4F0C-8686-944DDAFF8FCF.jpg"
-      }
-    ]
-  }
+    "title": "Styling Guides"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "link": "/"
+    },
+    {
+      "label": "Shop",
+      "link": "/collections/all/",
+      "submenu": [
+        {
+          "label": "Necklace Sets",
+          "link": "/collections/necklace-sets/"
+        },
+        {
+          "label": "Earrings",
+          "link": "/collections/earrings/"
+        },
+        {
+          "label": "Pendant Sets",
+          "link": "/collections/pendant-sets/"
+        },
+        {
+          "label": "Mala’s",
+          "link": "/collections/mala-s/"
+        },
+        {
+          "label": "The Dulha Collection",
+          "link": "/collections/the-dulha-collection/"
+        },
+        {
+          "label": "Hair Accessories",
+          "link": "/collections/hair-accessories/"
+        }
+      ]
+    },
+    {
+      "label": "The Shaadi Edit",
+      "link": "/collections/the-shaadi-edit/"
+    },
+    {
+      "label": "Rent",
+      "link": "/collections/jewellery-on-rent/"
+    },
+    {
+      "label": "Contact",
+      "link": "/pages/contact/"
+    },
+    {
+      "label": "Blogs",
+      "link": "/blogs/styling-guides/"
+    },
+    {
+      "label": "About Us",
+      "link": "/pages/about-us/"
+    },
+    {
+      "label": "Spotted In Bling",
+      "link": "/pages/spotted-in-bling/"
+    }
+  ],
+  "home_collections": [
+    "necklace-sets",
+    "earrings",
+    "pendant-sets",
+    "mala-s",
+    "the-dulha-collection",
+    "hair-accessories"
+  ],
+  "shaadi_edit_sections": [
+    "sangeet",
+    "haldi",
+    "mehendi",
+    "carnival-pool-party",
+    "groom"
+  ]
 }

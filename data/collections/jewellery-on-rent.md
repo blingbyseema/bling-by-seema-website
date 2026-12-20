@@ -1,0 +1,5 @@
+---
+title: Jewellery on Rent
+order: kundan-crescent-chandbali-necklace-set-with-ruby-accents-and-pearl-drops, antique-gold-long-haar-set-with-pink-and-green-stones-and-pendant, emerald-green-kundan-necklace-set-with-winged-motif-pendant, patchi-kundan-with-pearl-net-necklace-set-with-peacock-pendant-and-jhumkas, pearl-layered-kundan-choker-set-with-ruby-centre-and-emerald-florals, kundan-collar-choker-set-with-ruby-teardrop-pendant, antique-gold-ruby-emerald-coin-drop-choker-set, black-enamel-kundan-bridal-necklace-set-with-tikka, uncut-kundan-collar-necklace-set, emerald-ruby-kundan-three-layer-choker-set, pearl-drop-kundan-bridal-choker-set-with-tikka, pearl-strand-kundan-rani-haar, ruby-kundan-long-haar-set, long-kundan-rani-haar-set, mint-kundan-bridal-choker-set, the-noor-kundan-jadau-set, the-meera-royal-emerald-set
+---
+<p>Wear a statement set for your next celebration without buying it. Every piece here is rent-only and hand-picked by Seema. Tap <strong>Enquire to rent</strong> on any piece to check availability and the rental fee on WhatsApp. <a href="/pages/rental-policy">How renting works</a></p>
