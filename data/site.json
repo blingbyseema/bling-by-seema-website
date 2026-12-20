@@ -1,0 +1,45 @@
+{
+  "name": "Bling By Seema",
+  "domain": "www.blingbyseema.in",
+  "title": "Hand-Picked Kundan & Fine Jewellery",
+  "description": "Welcome to Bling By Seema, home to kundan necklace sets, jhumka earrings, pendant sets, malas and maang tikka. Every piece is hand-picked by Seema for its finish, detailing and value. Whether it's a family puja, a festive evening or a wedding, find jewellery to wear, gift or rent.",
+  "whatsapp": "918777684199",
+  "email": "blingbyseema@gmail.com",
+  "phone_display": "+91 87776 84199",
+  "instagram": "https://www.instagram.com/blingbyseema",
+  "facebook": "https://www.facebook.com/blingbyseema",
+  "announcement": "Check out our new arrivals !",
+  "logo": "assets/img/brand/34e9259d-b676-4196-a7bb-fe9f587f0a06.jpg",
+  "hero_image": "assets/img/brand/34e9259d-b676-4196-a7bb-fe9f587f0a06.jpg",
+  "footer_tagline": "embrace subtlety",
+  "blog": {
+    "handle": "styling-guides",
+    "title": "Styling Guides",
+    "articles": [
+      {
+        "handle": "which-earrings-suit-your-face-shape",
+        "title": "Which Earrings Suit Your Face Shape?",
+        "published": "2026-12-08T19:06:00+04:00",
+        "author": "Bling By Seema",
+        "summary": "Long or round face? Find the earrings that balance your features, from jhumkas and chandbalis to long drops.",
+        "image": "assets/img/blog/13561FAE-59C9-4378-8B50-0977B5236068_600x600.jpg"
+      },
+      {
+        "handle": "curated-elegance-my-top-5-bridesmaid-necklace-set-picks-from-bling-by-seema",
+        "title": "Curated Elegance: My Top 5 Bridesmaid Necklace Sets",
+        "published": "2026-10-12T13:25:10+04:00",
+        "author": "Seema Daga",
+        "summary": "Seema's five favourite necklace sets for bridesmaids and close family: Kundan and Jadau pieces that look festive in photos without upstaging the bride.",
+        "image": "assets/img/blog/D3E9A9B9-6508-4F0C-8686-944DDAFF8FCF.jpg"
+      },
+      {
+        "handle": "what-the-vogue-wedding-atelier-taught-us-about-bridal-jewellery",
+        "title": "What the Vogue Wedding Atelier Taught Us About Bridal Jewellery",
+        "published": "2026-09-13T11:59:17+04:00",
+        "author": "Seema Daga",
+        "summary": "The first-ever Vogue Wedding Atelier brought India's top bridal couturiers and jewellers together at the Taj Palace, Delhi — and the big theme was heritage craftsmanship made modern. Our latest blog post breaks…",
+        "image": "assets/img/blog/D3E9A9B9-6508-4F0C-8686-944DDAFF8FCF.jpg"
+      }
+    ]
+  }
+}
